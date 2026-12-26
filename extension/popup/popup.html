@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>AI Terms Summarizer</title>
+    <link rel="stylesheet" href="../shared/page.css" />
+    <style>
+      body { width: 300px; padding: 16px; }
+      h1 { font-size: 15px; margin: 0 0 8px; }
+      p { margin: 0 0 14px; }
+      .row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    </style>
+  </head>
+  <body>
+    <h1 id="name"></h1>
+    <p id="status" role="status"></p>
+    <div class="row">
+      <button id="go" class="primary" type="button" hidden></button>
+      <button id="settings" class="link" type="button"></button>
+    </div>
+    <script src="../shared/i18n.js"></script>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

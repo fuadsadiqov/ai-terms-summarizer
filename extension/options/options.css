@@ -1,0 +1,29 @@
+main { max-width: 640px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; gap: 14px; align-items: center; margin: 0 0 28px; }
+header p { margin: 0; }
+h1 { font-size: 22px; line-height: 1.25; margin: 0; }
+h2, legend { font-size: 17px; font-weight: 700; margin: 0 0 12px; padding: 0; }
+fieldset { border: 0; border-top: 1px solid var(--line); padding: 24px 0 0; margin: 0 0 28px; min-width: 0; }
+fieldset legend { float: left; width: 100%; }
+fieldset > :not(legend) { clear: both; }
+section { border-top: 1px solid var(--line); padding: 24px 0 0; }
+#providers { display: flex; flex-wrap: wrap; gap: 8px; }
+.provider { display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 10px; padding: 9px 14px 9px 12px; cursor: pointer; margin: 0; font-weight: 600; }
+.provider:has(input:checked) { border-color: var(--accent); background: var(--soft); }
+.provider input { margin: 0; flex: none; accent-color: var(--accent); }
+label { display: block; font-weight: 600; margin: 0 0 6px; }
+input:not([type='radio']):not([type='checkbox']), select {
+  width: 100%; padding: 9px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); margin: 0 0 6px;
+}
+.label-row { display: flex; justify-content: space-between; gap: 12px; }
+.key-row { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; }
+.key-row input { flex: 1; margin: 0; }
+a { color: var(--accent); }
+.check { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; margin: 14px 0 0; cursor: pointer; }
+.check input { margin: 4px 0 0; accent-color: var(--accent); }
+.muted { margin: 0 0 12px; }
+.actions { display: flex; align-items: center; gap: 18px; margin: 16px 0 0; }
+#status { min-height: 1.5em; margin: 12px 0 0; overflow-wrap: anywhere; }
+#status.bad { color: var(--bad); }
+#status.good { color: var(--good); }
+li { margin: 0 0 8px; }

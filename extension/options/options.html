@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>AI Terms Summarizer</title>
+    <link rel="icon" href="../icons/icon-32.png" />
+    <link rel="stylesheet" href="../shared/page.css" />
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="../icons/icon-48.png" alt="" width="40" height="40" />
+        <div>
+          <h1 id="name"></h1>
+          <p class="muted" data-t="optIntro"></p>
+        </div>
+      </header>
+
+      <form id="form" novalidate>
+        <fieldset>
+          <legend data-t="optStep1"></legend>
+          <div id="providers"></div>
+        </fieldset>
+
+        <fieldset id="account" hidden>
+          <legend data-t="optStep2"></legend>
+          <div id="base-url-row">
+            <label for="base-url" data-t="optBaseUrl"></label>
+            <input id="base-url" type="url" placeholder="https://api.example.com/v1" spellcheck="false" autocomplete="off" />
+            <p class="muted" data-t="optBaseUrlHint"></p>
+          </div>
+          <div class="label-row">
+            <label for="key" id="key-label"></label>
+            <a id="get-key" target="_blank" rel="noopener noreferrer" data-t="optGetKey"></a>
+          </div>
+          <div class="key-row">
+            <input id="key" type="password" spellcheck="false" autocomplete="off" />
+            <button id="reveal" type="button" class="link" aria-controls="key"></button>
+          </div>
+          <label for="model" data-t="optModel"></label>
+          <input id="model" list="models" spellcheck="false" autocomplete="off" />
+          <datalist id="models"></datalist>
+          <p class="muted" id="model-hint"></p>
+          <div class="actions">
+            <button id="save" class="primary" type="submit" data-t="optSave"></button>
+            <button id="remove" class="link" type="button" data-t="optRemove" hidden></button>
+          </div>
+          <p id="status" role="status"></p>
+        </fieldset>
+      </form>
+
+      <fieldset>
+        <legend data-t="optStep3"></legend>
+        <label for="language" data-t="optLanguage"></label>
+        <select id="language"></select>
+        <p class="muted" data-t="optLanguageHint"></p>
+        <label class="check"><input id="show-button" type="checkbox" /> <span data-t="optShowButton"></span></label>
+        <label class="check"><input id="auto-run" type="checkbox" /> <span data-t="optAutoRun"></span></label>
+        <p class="muted" data-t="optAutoRunHint"></p>
+      </fieldset>
+
+      <section>
+        <h2 data-t="optPrivacyTitle"></h2>
+        <ul>
+          <li data-t="optPrivacy1"></li>
+          <li data-t="optPrivacy2"></li>
+          <li data-t="optPrivacy3"></li>
+          <li data-t="optPrivacyGemini" id="privacy-gemini" hidden></li>
+        </ul>
+      </section>
+    </main>
+    <script src="../shared/i18n.js"></script>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>
